@@ -1,0 +1,25 @@
+country,orders,avg_order_value,avg_tracks_per_order,total_revenue
+Chile,7,6.66,5.4,46.62
+Ireland,7,6.52,5.4,45.62
+Hungary,7,6.52,5.4,45.62
+Czech Republic,14,6.45,5.4,90.24
+Austria,7,6.09,5.4,42.62
+Finland,7,5.95,5.4,41.62
+Netherlands,7,5.8,5.4,40.62
+India,13,5.79,5.7,75.26
+USA,91,5.75,5.4,523.06
+Norway,7,5.66,5.4,39.62
+Germany,28,5.59,5.4,156.48
+France,35,5.57,5.4,195.1
+Sweden,7,5.52,5.4,38.62
+Portugal,14,5.52,5.4,77.24
+Canada,56,5.43,5.4,303.96
+Brazil,35,5.43,5.4,190.1
+United Kingdom,21,5.37,5.4,112.86
+Spain,7,5.37,5.4,37.62
+Poland,7,5.37,5.4,37.62
+Italy,7,5.37,5.4,37.62
+Denmark,7,5.37,5.4,37.62
+Belgium,7,5.37,5.4,37.62
+Australia,7,5.37,5.4,37.62
+Argentina,7,5.37,5.4,37.62

@@ -1,0 +1,6 @@
+media_type,distinct_tracks_sold,units_sold,revenue,revenue_share_pct
+MPEG audio file,1745,1976,1956.24,84.01
+Protected MPEG-4 video file,103,111,220.89,9.49
+Protected AAC audio file,129,146,144.54,6.21
+Purchased AAC audio file,4,4,3.96,0.17
+AAC audio file,3,3,2.97,0.13

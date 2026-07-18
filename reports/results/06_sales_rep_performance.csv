@@ -1,0 +1,4 @@
+employee_id,sales_rep,title,hire_date,customers_managed,orders,total_revenue,revenue_per_customer,avg_order_value
+3,Jane Peacock,Sales Support Agent,2002-04-01,21,146,833.04,39.67,5.71
+4,Margaret Park,Sales Support Agent,2003-05-03,20,140,775.4,38.77,5.54
+5,Steve Johnson,Sales Support Agent,2003-10-17,18,126,720.16,40.01,5.72

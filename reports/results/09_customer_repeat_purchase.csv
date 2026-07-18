@@ -1,0 +1,60 @@
+customer_id,customer_name,country,orders,lifetime_value,avg_days_between_orders,active_lifespan_days
+1,Luís Gonçalves,Brazil,7,39.62,208.0,1245.0
+5,František Wichterlová,Czech Republic,7,40.62,208.0,1245.0
+9,Kara Nielsen,Denmark,7,37.62,208.0,1245.0
+13,Fernanda Ramos,Brazil,7,37.62,208.0,1245.0
+17,Jack Smith,USA,7,39.62,208.0,1245.0
+18,Michelle Brooks,USA,7,37.62,208.0,1245.0
+22,Heather Leacock,USA,7,39.62,208.0,1245.0
+26,Richard Cunningham,USA,7,47.62,208.0,1245.0
+30,Edward Francis,Canada,7,37.62,208.0,1245.0
+34,João Fernandes,Portugal,7,39.62,208.0,1245.0
+35,Madalena Sampaio,Portugal,7,37.62,208.0,1245.0
+38,Niklas Schröder,Germany,7,37.62,208.0,1245.0
+39,Camille Bernard,France,7,38.62,208.0,1245.0
+43,Isabelle Mercier,France,7,40.62,208.0,1245.0
+47,Lucas Mancini,Italy,7,37.62,208.0,1245.0
+51,Joakim Johansson,Sweden,7,38.62,208.0,1245.0
+55,Mark Taylor,Australia,7,37.62,208.0,1245.0
+56,Diego Gutiérrez,Argentina,7,37.62,208.0,1245.0
+2,Leonie Köhler,Germany,7,37.62,215.0,1289.0
+3,François Tremblay,Canada,7,39.62,215.0,1289.0
+7,Astrid Gruber,Austria,7,42.62,215.0,1289.0
+11,Alexandre Rocha,Brazil,7,37.62,215.0,1289.0
+15,Jennifer Peterson,Canada,7,38.62,215.0,1289.0
+19,Tim Goyer,USA,7,38.62,215.0,1289.0
+20,Dan Miller,USA,7,39.62,215.0,1289.0
+24,Frank Ralston,USA,7,43.62,215.0,1289.0
+28,Julia Barnett,USA,7,43.62,215.0,1289.0
+32,Aaron Mitchell,Canada,7,37.62,215.0,1289.0
+36,Hannah Schneider,Germany,7,37.62,215.0,1289.0
+40,Dominique Lefebvre,France,7,38.62,215.0,1289.0
+41,Marc Dubois,France,7,37.62,215.0,1289.0
+45,Ladislav Kovács,Hungary,7,45.62,215.0,1289.0
+49,Stanisław Wójcik,Poland,7,37.62,215.0,1289.0
+53,Phil Hughes,United Kingdom,7,37.62,215.0,1289.0
+57,Luis Rojas,Chile,7,46.62,215.0,1289.0
+58,Manoj Pareek,India,7,38.62,215.0,1289.0
+59,Puja Srivastava,India,6,36.64,230.0,1151.0
+6,Helena Holý,Czech Republic,7,49.62,264.0,1586.0
+10,Eduardo Martins,Brazil,7,37.62,264.0,1586.0
+14,Mark Philips,Canada,7,37.62,264.0,1586.0
+27,Patrick Gray,USA,7,37.62,264.0,1586.0
+31,Martha Silk,Canada,7,37.62,264.0,1586.0
+44,Terhi Hämäläinen,Finland,7,41.62,264.0,1586.0
+48,Johannes Van der Berg,Netherlands,7,40.62,264.0,1586.0
+52,Emma Jones,United Kingdom,7,37.62,264.0,1586.0
+12,Roberto Almeida,Brazil,7,37.62,266.0,1596.0
+16,Frank Harris,USA,7,37.62,266.0,1596.0
+29,Robert Brown,Canada,7,37.62,266.0,1596.0
+33,Ellie Sullivan,Canada,7,37.62,266.0,1596.0
+37,Fynn Zimmermann,Germany,7,43.62,266.0,1596.0
+50,Enrique Muñoz,Spain,7,37.62,266.0,1596.0
+54,Steve Murray,United Kingdom,7,37.62,266.0,1596.0
+4,Bjørn Hansen,Norway,7,39.62,289.0,1735.0
+8,Daan Peeters,Belgium,7,37.62,289.0,1735.0
+21,Kathy Chase,USA,7,37.62,289.0,1735.0
+25,Victor Stevens,USA,7,42.62,289.0,1735.0
+42,Wyatt Girard,France,7,39.62,289.0,1735.0
+46,Hugh O'Reilly,Ireland,7,45.62,289.0,1735.0
+23,John Gordon,USA,7,37.62,298.0,1788.0
